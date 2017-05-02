@@ -1,4 +1,3 @@
-## Aesthetics
 It would be great to use SOURCE 2017 as an opportunity to move past cubes and spheres. They're great fun, don't get me wrong, but I think there might be more to games than platonic solids and primary colors? Examples of Arcadia that aren't glitchy or geometrically basic would be good for the portfolio, as well.
 
 ### Voxels
